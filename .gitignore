@@ -1,0 +1,37 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Blender local files & backups (heavy binaries stay local or on Google Drive)
+*.blend
+*.blend1
+*.blend2
+studio/out/
+
+# Generated episode intermediates & outputs
+episodes/*/preview/
+episodes/*/out/
+episodes/*/render_job/
+
+# Media binaries (do not bloat Git repo for Antigravity Cloud)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.exr
+*.zip

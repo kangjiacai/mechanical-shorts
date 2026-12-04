@@ -1,0 +1,21 @@
+{
+  "fps": 30,
+  "duration_sec": 20.0,
+  "bgm": null,
+  "events": [
+    { "frame": 16, "type": "gear_tick", "gain_db": -6.0, "pitch": 1.0 },
+    { "frame": 34, "type": "thud", "gain_db": -8.0, "pitch": 1.1 },
+    { "frame": 60, "type": "gear_tick", "gain_db": -6.0, "pitch": 1.05 },
+    { "frame": 88, "type": "whoosh_cutaway", "gain_db": -4.0, "pitch": 1.0 },
+    { "frame": 120, "type": "slide", "gain_db": -7.0, "pitch": 1.0 },
+    { "frame": 152, "type": "click", "gain_db": -3.0, "pitch": 1.0 },
+    { "frame": 198, "type": "spring_boing", "gain_db": -7.0, "pitch": 0.95 },
+    { "frame": 250, "type": "latch", "gain_db": -4.0, "pitch": 1.0 },
+    { "frame": 310, "type": "slide", "gain_db": -6.0, "pitch": 0.9 },
+    { "frame": 365, "type": "spring_boing", "gain_db": -7.0, "pitch": 1.05 },
+    { "frame": 420, "type": "click", "gain_db": -3.0, "pitch": 1.1 },
+    { "frame": 465, "type": "gear_tick", "gain_db": -5.0, "pitch": 1.0 },
+    { "frame": 500, "type": "thud", "gain_db": -6.0, "pitch": 1.0 },
+    { "frame": 532, "type": "whoosh_cutaway", "gain_db": -6.0, "pitch": 0.9 }
+  ]
+}
